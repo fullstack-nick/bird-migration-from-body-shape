@@ -50,4 +50,4 @@ jupyter execute --kernel_name=bird-migration --timeout=600 --inplace bird-migrat
 
 The first run downloads the [17.8 MB AVONET v7 archive](https://ndownloader.figshare.com/files/38429873) into `data/` and checks its SHA-256. For offline use, save that file as `data/avonet.zip` first. The notebook verifies the [original species split](data/species-split.csv) and regenerates the figures, result tables and fitted forest under `results/`. The report and slides are snapshots of the completed analysis.
 
-Nick Petrushin developed this project for *Introduction to Machine Learning and Data Mining* at Central European University. Codex assisted with implementation, execution checks and preparation of the write-up and slides. See [data and artwork credits](docs/credits.md) for sources and reuse terms.
+Nick Petrushin developed this project for *Introduction to Machine Learning and Data Mining* at Central European University. See [data and artwork credits](docs/credits.md) for sources and reuse terms.
