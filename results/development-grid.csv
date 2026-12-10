@@ -1,0 +1,15 @@
+Algorithm,Inputs,Settings,Mean AP,Selected
+Logistic regression,Wing only,{'model__C': 0.1},0.2544655075668721,True
+Logistic regression,Wing only,{'model__C': 1},0.2544655075668721,False
+Logistic regression,Wing only,{'model__C': 10},0.2544655075668721,False
+Logistic regression,All eight,{'model__C': 0.1},0.3476546179825484,True
+Logistic regression,All eight,{'model__C': 1},0.34380491291396825,False
+Logistic regression,All eight,{'model__C': 10},0.34100223773220917,False
+Random forest,Wing only,"{'max_depth': 3, 'min_samples_leaf': 5}",0.32599274633828956,False
+Random forest,Wing only,"{'max_depth': 3, 'min_samples_leaf': 20}",0.32684532843728525,False
+Random forest,Wing only,"{'max_depth': 6, 'min_samples_leaf': 5}",0.3183435550675716,False
+Random forest,Wing only,"{'max_depth': 6, 'min_samples_leaf': 20}",0.3278706528833073,True
+Random forest,All eight,"{'max_depth': 3, 'min_samples_leaf': 5}",0.4713737718064587,False
+Random forest,All eight,"{'max_depth': 3, 'min_samples_leaf': 20}",0.47205642810035575,False
+Random forest,All eight,"{'max_depth': 6, 'min_samples_leaf': 5}",0.5156888454537752,True
+Random forest,All eight,"{'max_depth': 6, 'min_samples_leaf': 20}",0.5124883953387711,False

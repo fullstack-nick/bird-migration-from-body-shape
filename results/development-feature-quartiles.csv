@@ -1,0 +1,17 @@
+Group,Feature,Q1,Median,Q3
+Residents,Hand-Wing.Index,13.9,19.1,27.0
+Residents,Wing.Length,64.42500000000001,87.3,134.6
+Residents,Tail.Length,48.9,67.7,100.07499999999999
+Residents,Tarsus.Length,17.0,21.6,30.3
+Residents,Beak.Length_Culmen,14.8,19.9,27.4
+Residents,Beak.Length_Nares,8.6,11.8,17.3
+Residents,Beak.Width,3.7,5.1,7.5
+Residents,Beak.Depth,3.9,5.8,9.1
+Migrants,Hand-Wing.Index,24.5,33.9,51.4
+Migrants,Wing.Length,79.3,116.2,200.2
+Migrants,Tail.Length,53.6,70.4,104.8
+Migrants,Tarsus.Length,18.5,23.2,34.3
+Migrants,Beak.Length_Culmen,14.6,20.4,35.3
+Migrants,Beak.Length_Nares,8.3,11.8,21.0
+Migrants,Beak.Width,3.6,4.8,7.5
+Migrants,Beak.Depth,3.8,5.6,9.5

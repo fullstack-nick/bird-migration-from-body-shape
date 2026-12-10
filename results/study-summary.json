@@ -1,0 +1,64 @@
+{
+  "versions": {
+    "Python": "3.12.14",
+    "pandas": "3.0.1",
+    "numpy": "2.5.3",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.10.8",
+    "openpyxl": "3.1.5",
+    "ipykernel": "7.2.0",
+    "nbformat": "5.10.4",
+    "nbclient": "0.10.4"
+  },
+  "filter_counts": {
+    "All BirdLife species": 11009,
+    "Pass the biometric filter": 10141,
+    "Intermediate category removed": 1123,
+    "Missing category removed": 14,
+    "Eligible species": 9004,
+    "Residents (target 0)": 8057,
+    "Migrants (target 1)": 947,
+    "Genera": 2110,
+    "Families": 231
+  },
+  "development": {
+    "species": 7195,
+    "genera": 1688,
+    "migrants": 689
+  },
+  "test": {
+    "species": 1809,
+    "genera": 422,
+    "migrants": 258
+  },
+  "development_wing_quartiles": {
+    "Residents": {
+      "Species": 6506,
+      "25th percentile": 13.9,
+      "Median": 19.1,
+      "75th percentile": 27.0
+    },
+    "Migrants": {
+      "Species": 689,
+      "25th percentile": 24.5,
+      "Median": 33.9,
+      "75th percentile": 51.4
+    }
+  },
+  "development_review": {
+    "Reviewed": 721,
+    "Migrants found": 338,
+    "Residents selected": 383,
+    "Migrants missed": 351,
+    "Precision": 0.46879334257975036,
+    "Recall": 0.49056603773584906
+  },
+  "test_review": {
+    "Reviewed": 181,
+    "Migrants found": 125,
+    "Residents selected": 56,
+    "Migrants missed": 133,
+    "Precision": 0.6906077348066298,
+    "Recall": 0.4844961240310077
+  }
+}

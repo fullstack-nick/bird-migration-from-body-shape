@@ -1,0 +1,15 @@
+# Downloaded data and generated estimator
+/data/avonet.zip
+/results/*.joblib
+
+# Local environments and notebook caches
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+~$*
+.env
+.env.*

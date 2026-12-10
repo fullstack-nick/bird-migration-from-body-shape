@@ -1,0 +1,176 @@
+{
+  "raw": 11009,
+  "measured": 10141,
+  "eligible": 9004,
+  "positives": 947,
+  "genera": 2110,
+  "families": 231,
+  "duplicate_species": 0,
+  "duplicate_trait_vectors": 0,
+  "missing_predictors": 0,
+  "nonpositive_values": 0,
+  "measured_label_distribution": {
+    "1.0": 8057,
+    "2.0": 1123,
+    "3.0": 947,
+    "NaN": 14
+  },
+  "dictionary_rows": [
+    [
+      "Hand-Wing.Index",
+      "100*DK/Lw, where DK is Kipp’s distance and Lw is wing length (i.e., Kipp’s distance corrected for wing size). Species average HWI differ from estimates in Sheard et al. (2020) because of much higher sampling of individuals in some species, as well as taxonomic effects in the BirdLife list",
+      "continuous",
+      "",
+      ""
+    ],
+    [
+      "Mass",
+      "Body mass given as species average (incorporating both male and female body mass)",
+      "continuous",
+      "gram",
+      "See Mass Source column"
+    ],
+    [
+      "Mass.Source",
+      "Dunning (= Dunning, JB [2008] CRC Handbook of Avian Body Masses);\nEltonTraits_Other (= mass published by Wilman et al. 2014 EltonTraits 1.0. Ecology, on basis of literature other than Dunning, usually Handbook of the Birds of the World [now Birds of the World, Cornell])\nEltonTraits_GenAvg (= average of the genus, published in Wilman et al. 2014 EltonTraits 1.0. Ecology); \nEltonTraits_Model (= inferred from mass and length data, with mass-length relationships parameterized at family level, published in Wilman et al. 2014 EltonTraits 1.0. Ecology);\nUpdated_literature (= any previous data that was calculated indirectly by Wilman et al. 2014 [Genavg or Modelled] or missing due to taxonomic gaps in BirdLife/eBird was replaced with new data where available from literature and online resources, including Birds of the World - specific sources are listed in the Mass.Ref.Source column);  \nUpdated_live.sample (= any previous data that was calculated indirectly by Wilman et al. 2014 [Genavg or Modelled] or missing due to taxonomic gaps in BirdLife/eBird was replaced with new data where available from museum labels and/or field data of from wild birds weighed using a Pezola balance before release. Specific sources are listed in the Mass.Ref.Source column);  \nInferred (= where EltonTraits GenAvg or Modelled data seemed misleading, and no published data were available for updating, we replaced it where possible with data inferred directly from a morphologically similar relative. Reference species and Traits inferred columns indicate where mass has been inferred and from which species);\nDataFromSplit (= daughter species body mass inferred from parent species after split; the parent or nominate form is typically morphologically similar and provides a reasonable estimate of body mass, particularly as mass data used to calculate the parent species body mass in earlier publications sometimes includes data from the recently split daughter species).\n",
+      "categorical",
+      "",
+      ""
+    ],
+    [
+      "Inference",
+      "NO = all biometric trait data were obtained from direct measurement of specimens, or in the case of body mass from published sources\nYES = at least some of the biometric traits were unavailable from specimens so these trait data were inferred from a closely related species; in some cases all morphological measurements were taken directly except for body mass, which can't be measured on museum specimens.",
+      "binary",
+      "",
+      ""
+    ],
+    [
+      "Migration",
+      "1 = Sedentary. \n2 = Partially migratory, i.e. minority of population migrates long distances, or most of population undergoes short-distance migration, nomadic movements, distinct altitudinal migration, etc.\n3 = Migratory, i.e. majority of population undertakes long-distance migration",
+      "discrete",
+      "",
+      "Tobias & Pigot (2019) Phil. Trans. Roy. Soc."
+    ]
+  ],
+  "holdout_size_only": 1809,
+  "development": 7195,
+  "reproduction": {
+    "train": 5550,
+    "validation": 1645,
+    "positive": 161,
+    "prevalence": 0.09787234042553192,
+    "logistic_wing": 0.18920686568431472,
+    "forest_wing": 0.23296895899594952,
+    "forest_all": 0.4430430074895837
+  },
+  "mass_provenance_in_eligible": {
+    "Dunning": 7462,
+    "Updated_literature": 561,
+    "DataFromSplit": 506,
+    "EltonTraits_GenAvg": 269,
+    "EltonTraits_Model": 158,
+    "Updated_live.sample": 38,
+    "EltonTraits_Other": 9,
+    "Inferred": 1
+  },
+  "genus_dev_folds": [
+    {
+      "train": 5759,
+      "validation": 1436,
+      "positive": 137,
+      "prevalence": 0.09540389972144847,
+      "forest_wing": 0.36973585287290206,
+      "forest_all": 0.5583252521066846
+    },
+    {
+      "train": 5755,
+      "validation": 1440,
+      "positive": 138,
+      "prevalence": 0.09583333333333334,
+      "forest_wing": 0.3030218064261817,
+      "forest_all": 0.4993042372494314
+    },
+    {
+      "train": 5755,
+      "validation": 1440,
+      "positive": 138,
+      "prevalence": 0.09583333333333334,
+      "forest_wing": 0.34546762514622087,
+      "forest_all": 0.5576285821333883
+    },
+    {
+      "train": 5758,
+      "validation": 1437,
+      "positive": 137,
+      "prevalence": 0.0953375086986778,
+      "forest_wing": 0.28371803272003,
+      "forest_all": 0.3990379129900602
+    },
+    {
+      "train": 5753,
+      "validation": 1442,
+      "positive": 139,
+      "prevalence": 0.09639389736477115,
+      "forest_wing": 0.29942173858147814,
+      "forest_all": 0.5532263564862115
+    }
+  ],
+  "genus_dev_means": {
+    "prevalence": 0.09576039449031282,
+    "forest_wing": 0.3202730111493626,
+    "forest_all": 0.5135044681931553
+  },
+  "Family1_dev_folds": [
+    {
+      "train": 5778,
+      "validation": 1417,
+      "positive": 126,
+      "prevalence": 0.08892025405786874,
+      "forest_wing": 0.13548903599221124,
+      "forest_all": 0.632951785958783
+    },
+    {
+      "train": 5720,
+      "validation": 1475,
+      "positive": 155,
+      "prevalence": 0.10508474576271186,
+      "forest_wing": 0.36065709840606075,
+      "forest_all": 0.46149473960502096
+    },
+    {
+      "train": 5778,
+      "validation": 1417,
+      "positive": 126,
+      "prevalence": 0.08892025405786874,
+      "forest_wing": 0.15688931881024734,
+      "forest_all": 0.3998017008346479
+    },
+    {
+      "train": 5769,
+      "validation": 1426,
+      "positive": 134,
+      "prevalence": 0.09396914446002805,
+      "forest_wing": 0.2776946662724559,
+      "forest_all": 0.30924548095815163
+    },
+    {
+      "train": 5735,
+      "validation": 1460,
+      "positive": 148,
+      "prevalence": 0.10136986301369863,
+      "forest_wing": 0.44985908687726683,
+      "forest_all": 0.5338790820870392
+    }
+  ],
+  "Family1_dev_means": {
+    "prevalence": 0.09565285227043521,
+    "forest_wing": 0.2761178412716484,
+    "forest_all": 0.46747455788872855
+  },
+  "software": {
+    "python": "3.12.14",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.1",
+    "numpy": "2.5.3"
+  }
+}
